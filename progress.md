@@ -6,7 +6,9 @@
 - 登録済みは8ツール。ハブの `/` は「クロール済み - インデックス未登録」（前回クロール 2026-07-14）。`/book_mockup/` は未登録。
 - `/sitemap.xml` は 2026-11-06 の送信から「取得できませんでした」のまま。公開ファイルは HTTP 200・XML として正常（10 URL）。
 - 対応: 一覧の下に閉じた「ツールの概要・よくある質問」を追加し、`sitemap.xml` の lastmod を更新。AGENTS.md の古い配色の記述を直した。
-- 次の一手: サイトマップの再送信と `/`・`/book_mockup/` のインデックス登録リクエスト。
+- ユーザーの許可を得て、Google に `/sitemap.xml` を再送信し、`/` と `/book_mockup/` のインデックス登録をリクエストした（再送信直後の表示は「取得できませんでした」のまま）。
+- Bing Webmaster Tools: `index.html` の `msvalidate.01` タグで所有権を確認し、`/sitemap.xml` を送信した（送信直後は Processing）。旧 `/page-count/`・`/kanji-checker/`・`/edu-kanji-checker/` の sitemap.xml 3件は登録されたまま。
+- 次の一手: 1〜2週間後に Google・Bing のサイトマップの状態と、`/`・`/book_mockup/` の登録状況を確認する。
 
 ## 2026-11-27 セッション（ライセンス統一・帰属表示）
 
