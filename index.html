@@ -212,6 +212,16 @@ Applies to original code; third-party materials and separately licensed content 
             transform: translateX(3px);
         }
 
+        .et-about { margin-top: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; font-size: 0.875rem; }
+        .et-about summary { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; min-height: 44px; padding: 0.5rem 1.25rem; font-weight: 700; cursor: pointer; list-style: none; }
+        .et-about summary::-webkit-details-marker { display: none; }
+        .et-about[open] summary .et-i { transform: rotate(180deg); }
+        .et-about-body { padding: 0 1.25rem 1.25rem; color: var(--text-sub); line-height: 1.8; }
+        .et-about-body h2 { margin: 1rem 0 0.25rem; font-size: 0.9375rem; color: var(--text); }
+        .et-about-body p, .et-about-body dd { margin: 0; }
+        .et-about-body dt { margin-top: 0.75rem; font-weight: 700; color: var(--text); }
+        .et-about-body a { color: var(--accent-ink); }
+
         footer {
             margin-top: 2.5rem;
             font-size: 0.8125rem;
@@ -352,6 +362,23 @@ footer a[href="https://edi-tool.github.io/"] { display: inline-flex; align-items
                 <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             </a>
         </main>
+
+        <details class="et-about">
+            <summary>ツールの概要・よくある質問<span class="et-i et-i-chevron-down" aria-hidden="true"></span></summary>
+            <div class="et-about-body">
+                <h2>先生の教材づくりに</h2>
+                <p>配当学年の確認は<a href="https://edi-tool.github.io/edu-kanji-checker/">教育漢字さん</a>、常用漢字の確認は<a href="https://edi-tool.github.io/kanji-checker/">常用漢字さん</a>、指導案や紀要の表記をそろえるには<a href="https://edi-tool.github.io/hyoki-checker/">表記統一さん</a>、板書写真の補正は<a href="https://edi-tool.github.io/kokuban-adjust/">黒板補正さん</a>、算数・数学の図は<a href="https://edi-tool.github.io/zukei-drafter/">図形作成さん</a>、所見や通信の字数は<a href="https://edi-tool.github.io/moji-counter/">文字数集計さん</a>が使えます。</p>
+                <h2>編集・制作に</h2>
+                <p>台割りと背幅の目安は<a href="https://edi-tool.github.io/page-count/">ページ調整さん</a>、書影づくりは<a href="https://edi-tool.github.io/book_mockup/">立体書影さん</a>、配色の検討は<a href="https://edi-tool.github.io/color-palette/">配色提案さん</a>が使えます。</p>
+                <h2>よくある質問</h2>
+                <dl>
+                    <dt>費用や登録は必要ですか？</dt>
+                    <dd>どちらも不要です。ブラウザで開いてすぐ使えます。</dd>
+                    <dt>ファイルや文章は送信されますか？</dt>
+                    <dd>解析や画像の処理はブラウザ内で行います。例外などの詳しい扱いは、各ツールの説明をご覧ください。</dd>
+                </dl>
+            </div>
+        </details>
 
         <!-- 社内向けのツールは、カードにせず小さく載せる（検索に出さない: リンクは nofollow、sitemap には載せない） -->
         <p class="minor-tools"><span class="minor-label">社内向け</span><a href="https://edi-tool.github.io/sku-to-qr/" rel="nofollow">QRコードさん</a></p>

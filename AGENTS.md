@@ -14,7 +14,7 @@
 ## 守ること
 
 - 依存なしの Vanilla HTML/CSS。極限の軽量化を維持し、ライブラリを追加しない。
-- デザインは全ツール共通のトークン（背景 #f8f6f2 / アクセント #f28c06 ほか）で統一。
+- デザインは全ツール共通のトークン（背景 #f5f5f7 / アクセント #ff6a00 ほか。正本は edi-tool/.github の `DESIGN.md`）で統一。
 - ツールを増減したら `index.html` のカード・`sitemap.xml`・README の「掲載ツール」表・`404.html` の一覧・OGP 画像（`scripts/ogp/`）をそろえ、別リポジトリ edi-tool/.github の `profile/README.md` も更新する。
 - `sitemap.xml` は手動管理（各ツールを束ねた一覧）。jekyll-sitemap を導入しない（sitemap.xml が上書きされるため）。
 - `robots.txt` は github.io サブドメイン全体で共有され、このリポジトリからのみ配信できる。
