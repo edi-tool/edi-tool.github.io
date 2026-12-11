@@ -79,6 +79,18 @@ Applies to original code; third-party materials and separately licensed content 
             *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
         }
 
+        .skip-link {
+            position: fixed;
+            z-index: 10;
+            top: .75rem;
+            left: .75rem;
+            padding: .65rem .9rem;
+            border-radius: .5rem;
+            background: var(--surface);
+            color: var(--accent-ink);
+        }
+        .skip-link:not(:focus) { clip-path: inset(50%); }
+
         body {
             font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, Roboto, sans-serif;
             background-color: var(--bg);
@@ -287,6 +299,7 @@ footer a[href="https://edi-tool.github.io/"] { display: inline-flex; align-items
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">ツール一覧へ移動</a>
 
     <div class="container">
         <header>
@@ -294,7 +307,7 @@ footer a[href="https://edi-tool.github.io/"] { display: inline-flex; align-items
             <p class="lead">執筆・編集の実務に役立つ、ブラウザ完結の無料ツール集。<br>ファイルは外部送信しません。</p>
         </header>
 
-        <main class="tool-grid">
+        <main class="tool-grid" id="main-content" tabindex="-1">
             <a class="tool-card" href="https://edi-tool.github.io/edu-kanji-checker/">
                 <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg></span>
                 <span class="tool-body">
