@@ -209,9 +209,22 @@ Applies to original code; third-party materials and separately licensed content 
             color: var(--text-sub);
             transition: transform 0.15s, color 0.15s;
         }
-        .tool-card:hover .tool-arrow {
+        .tool-card:is(:hover, :focus-visible) .tool-arrow {
             color: var(--text);
-            transform: translateX(3px);
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            .tool-arrow {
+                transition-timing-function: cubic-bezier(.22, 1, .36, 1), ease;
+            }
+            .tool-card:is(:hover, :focus-visible) .tool-arrow {
+                transform: translateX(3px);
+            }
+            .tool-icon {
+                transition: transform .18s cubic-bezier(.22, 1, .36, 1);
+            }
+            .tool-card:active .tool-icon {
+                transform: scale(.93);
+            }
         }
 
         .et-about { margin-top: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; font-size: 0.875rem; }
